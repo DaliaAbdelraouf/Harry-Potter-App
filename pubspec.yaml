@@ -36,6 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.2
   lottie: ^2.3.2
   animated_text_kit: ^4.2.2
+  url_launcher: ^6.2.5
 
 dev_dependencies:
   flutter_test:
@@ -47,6 +48,10 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^2.0.0
+
+  
+dependency_overrides:
+  archive: ^3.6.1
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -71,7 +76,22 @@ flutter:
     - assets/images/Hogwarts-Houses2.jpg
     - assets/images/magic.png
     - assets/images/logo.png
-
+    - assets/images/background.jpeg
+    - assets/images/harry_home.png
+    - assets/images/Icon_Home1.png
+    - assets/images/Icon2.png
+    - assets/images/Icon3.png
+    - assets/images/HomeIcon4.png
+    - assets/images/Icon5Map.png
+    - assets/images/HomeIcon6.png
+    - assets/images/series1.png
+    - assets/images/series2.jpg
+    - assets/images/series3.jpg
+    - assets/images/series4.jpg
+    - assets/images/series5.jpg
+    - assets/images/series6.jpg
+    - assets/images/series7.jpg
+    - assets/images/series8.jpg
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see

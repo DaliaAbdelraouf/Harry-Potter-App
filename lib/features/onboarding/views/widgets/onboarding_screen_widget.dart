@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:harry_potter_project/features/home/views/home_screen_view.dart';
 
 class OnboardingScreenWidget extends StatelessWidget {
   const OnboardingScreenWidget({
@@ -125,7 +126,12 @@ class OnboardingScreenWidget extends StatelessWidget {
                         curve: Curves.easeInOut,
                       );
                     } else {
-                      // TODO: Navigate to next screen
+                       Navigator.pushReplacement(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const HomeScreenView(),
+                          ),
+                        );
                     }
                   },
                   style: ElevatedButton.styleFrom(

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:harry_potter_project/features/home/views/home_screen_view.dart';
 import 'package:harry_potter_project/features/onboarding/views/onboarding_screen_view.dart';
 
 import 'features/splash/views/splash_view.dart';
@@ -18,6 +19,7 @@ class MyApp extends StatelessWidget {
       routes: {
         SplashView.id: (context) => const SplashView(),
         OnboardingScreenView.id: (context) => const OnboardingScreenView(),
+        HomeScreenView.id: (context) => const HomeScreenView(),
       },
       initialRoute: SplashView.id,
     );
